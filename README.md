@@ -1,18 +1,36 @@
-# Nova Ordem
+# Moneyball
 
-Este projeto consiste no desenvolvimento do jogo **Nova Ordem**, criado utilizando a Godot Engine.
+**Desenvolvedor:** Lucas Warmling (lucas.warmling@catolicasc.edu.br)  
+**Status:** Prototipagem
 
-Nova Ordem é um jogo de decisões inspirado em jogos do estilo *Reigns*, onde após a queda de um governo tradicional, um movimento revolucionário precisa organizar uma nova sociedade.
-O jogador toma decisões que impactam diferentes aspectos da sociedade, podendo levar à estabilidade ou ao colapso do novo sistema.
+Este projeto consiste no desenvolvimento do jogo **Moneyball**, um simulador em 2D criado utilizando a Godot Engine.
+
+---
+
+## Visão Geral
+
+Moneyball é um simulador de gestão esportiva e narrativa ramificada. O jogador assume o papel de um Analista de Dados com a missão de reestruturar um clube de futebol tradicional que se encontra afundado em dívidas. 
+
+Utilizando um sistema de cartas de decisões binárias (estilo *Reigns*), o jogador deve implementar uma cultura puramente estatística para salvar o time ao longo de uma temporada de 38 semanas. Cada escolha é crucial e exige o equilíbrio constante entre quatro pilares principais:
+
+* **Orçamento:** As finanças do clube.
+* **Diretoria:** A pressão e as expectativas dos executivos.
+* **Vestiário:** O moral e o entrosamento dos jogadores.
+* **Torcida:** A fúria ou o apoio dos fãs do clube.
+
+### Ficha Técnica
+* **Gênero:** Estratégia, Gerenciamento de Recursos, Narrativa Interativa / Cartas
+* **Público-Alvo:** Jogadores a partir de 14 anos interessados em gestão esportiva, análise de dados e mecânicas de tomada de decisão rápida que geram consequências a longo prazo.
+* **Plataformas:** PC
 
 ---
 
 ## Tecnologias Utilizadas
 
-Engine: Godot Engine
-Linguagem: GDScript
-Controle de Versão: Git
-Repositório: GitHub
+* **Engine:** Godot Engine
+* **Linguagem:** GDScript
+* **Controle de Versão:** Git
+* **Repositório:** GitHub
 
 ---
 
@@ -29,42 +47,5 @@ Antes de executar o projeto, certifique-se de possuir instalado:
 
 Clone o repositório do projeto:
 
-```
-git clone https://github.com/seu-usuario/Nova-Ordem.git
-```
-
-Após clonar o projeto, abra a pasta no Godot Engine através da opção **Import Project**.
-
----
-
-## Executando o Projeto
-
-1. Abra a Godot Engine
-2. Importe o projeto
-3. Selecione a cena principal
-4. Execute o projeto através do botão **Run**
-
----
-
-## Estrutura do Projeto
-
-```
-assets/      # Recursos visuais, áudio e elementos gráficos
-scenes/      # Cenas do jogo
-scripts/     # Scripts responsáveis pela lógica do jogo
-docs/        # Documentação do projeto
-build/       # Versões exportadas do jogo
-```
-
----
-
-## Status do Projeto
-
-Projeto em desenvolvimento.
-
----
-
-## Colaboração
-
-Este projeto é desenvolvido de forma colaborativa.
-Commits e alterações podem passar por revisão antes de serem integrados ao projeto principal.
+```bash
+git clone [https://github.com/seu-usuario/Moneyball.git](https://github.com/seu-usuario/Moneyball.git)
