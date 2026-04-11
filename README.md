@@ -70,5 +70,3 @@ Execute o projeto através do botão Run.
 Colaboração
 Este projeto é desenvolvido de forma colaborativa. Commits e alterações podem passar por revisão antes de serem integrados ao projeto principal.
 
-Licença
-Este projeto está licenciado sob a Licença MIT - consulte o arquivo LICENSE para mais detalhes.
