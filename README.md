@@ -49,3 +49,26 @@ Clone o repositório do projeto:
 
 ```bash
 git clone [https://github.com/seu-usuario/Moneyball.git](https://github.com/seu-usuario/Moneyball.git)
+Após clonar o projeto, abra a pasta no Godot Engine através da opção Import Project.
+
+Estrutura do Projeto
+Plaintext
+objects/       # Objetos, prefabs e nós instanciáveis do jogo
+resources/     # Recursos de dados personalizados (Resource) e assets diversos
+scenes/        # Cenas principais do jogo (UI, Cartas, Menus, Níveis)
+scripts/       # Scripts responsáveis pela lógica do jogo (GDScript)
+project.godot  # Arquivo principal de configuração do projeto na Godot
+Executando o Projeto
+Abra a Godot Engine.
+
+Importe o projeto da pasta recém-clonada selecionando o arquivo project.godot.
+
+Selecione a cena principal.
+
+Execute o projeto através do botão Run.
+
+Colaboração
+Este projeto é desenvolvido de forma colaborativa. Commits e alterações podem passar por revisão antes de serem integrados ao projeto principal.
+
+Licença
+Este projeto está licenciado sob a Licença MIT - consulte o arquivo LICENSE para mais detalhes.
